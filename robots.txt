@@ -8,5 +8,5 @@ Disallow: /books/_template.html
 Disallow: /RadeCoSite.html
 Disallow: /401.html
 
-Sitemap: https://radeandcopublishing.cloud/sitemap.xml
-# LLM guidance: https://radeandcopublishing.cloud/llms.txt
+Sitemap: https://radeandcopublishing.com/sitemap.xml
+# LLM guidance: https://radeandcopublishing.com/llms.txt
